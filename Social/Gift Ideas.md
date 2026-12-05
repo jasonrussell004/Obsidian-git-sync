@@ -13,6 +13,7 @@
 # For Me
 - Floor lamp for guest bedroom
 - Nightstand for guest bedroom
+- lego project hail mary ($99)
 - large polycarbonate chair mat for desk (at least 4ft x 4 ft)
 - jiggy puzzles
 - souper cubes
