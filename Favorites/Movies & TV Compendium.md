@@ -133,6 +133,7 @@
 	- Upload
 - 8
 	- First Man
+	- inside out 2
 	- Spider-Man brand new day
 	- 21
 	- Dumb money
@@ -184,6 +185,7 @@
 	- Jack Reacher
 - 7
 	- Brothers (2009)
+	- inside out
 	- The queens gambit
 	- The gorge
 	- Hitchhiker's guide to the Galaxy

@@ -13,6 +13,7 @@
 # For Me
 - Floor lamp for guest bedroom
 - Nightstand for guest bedroom
+- large polycarbonate chair mat for desk (at least 4ft x 4 ft)
 - jiggy puzzles
 - souper cubes
 - All-weather tires (all-terrain?)
