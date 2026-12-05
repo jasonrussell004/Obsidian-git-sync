@@ -116,3 +116,6 @@
 	- https://www.amazon.com/gp/product/B07MXK3QHJ/ref=ox_sc_saved_title_3?smid=A2ACDS6PGRFCLH&psc=1
 - Ceramic Mixing Spoon
 - Juicer
+- 2x monitor mounts
+- logic puzzles
+	- https://www.logicagiochi.com/
