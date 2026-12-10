@@ -39,3 +39,5 @@
 - 20 mg propranolol 3 times a day as needed
 
 - consider antidepressants as a way to heal the gut brain connection
+
+- always feel fine for a few minutes after waking up
