@@ -43,6 +43,5 @@
 - jumanji
 - xtronaut
 - risk
-- spy alley
 - yahtzee
 - sequence
