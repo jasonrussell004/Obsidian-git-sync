@@ -12,6 +12,6 @@
 		- MASTER 2
 		- ...
 	- Playlists (pinned)
-		- Mine
-		- Others
-		- Spotify
+		- By Me
+		- By Others
+		- By Spotify
