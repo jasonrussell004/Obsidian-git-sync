@@ -1,1 +1,17 @@
 ![[Pasted image 20261212223746.png]]
+- Playlist Dump = Liked Songs
+- Main Spotify Library = MASTER {N}
+	- keep master lists under 8000 songs each
+- Directory Structure:
+	- Liked Songs (pinned)
+	- Release Radar (pinned)
+	- Shred (pinned)
+	- Car (pinned)
+	- MASTER (pinned)
+		- MASTER 1
+		- MASTER 2
+		- ...
+	- Playlists (pinned)
+		- Mine
+		- Others
+		- Spotify
