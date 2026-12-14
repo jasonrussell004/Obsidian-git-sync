@@ -14,6 +14,8 @@
 - Floor lamp for guest bedroom
 - Nightstand for guest bedroom
 - lego project hail mary ($99)
+- office chair self-locking sit-to-lock caster wheels
+	- https://casterhq.com/products/set-of-5-self-braking-chair-caster-50-mm-diameter-wheel-5-piece-supports-375-lbs-per-set-of-5
 - puzzle table
 - large polycarbonate chair mat for desk (at least 4ft x 4 ft)
 - jiggy puzzles
