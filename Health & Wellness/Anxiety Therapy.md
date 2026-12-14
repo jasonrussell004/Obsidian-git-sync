@@ -80,3 +80,15 @@
 - spend more time processing emotions
 
 - need to get better at making hard decisions and being comfortable with them
+
+
+
+- CBT
+- Acceptance & commitment
+- narrative — externalizing
+	- you are not the problem, the problem is the problem
+
+- change requires discomfort
+
+conor@petalandpeak.com
+- tues and thurs
